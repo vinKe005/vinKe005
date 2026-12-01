@@ -109,7 +109,7 @@ Eu defino a arquitetura, o problema e os critérios; a IA acelera pesquisa, impl
 ## 🏆 Troféus
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vinKe005&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=-1&rank=-C,-B,-UNKNOWN" />
+  <img src="./assets/trophies.svg" width="100%" />
 </p>
 
 ---
