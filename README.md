@@ -46,8 +46,29 @@ const ME: Kevin = Kevin {
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,js,ts,html,css,react,git,github,linux,windows,vscode,androidstudio,wasm&perline=7" />
+  <img src="https://skillicons.dev/icons?i=rust,js,ts,html,css,arduino,git,github,windows,vscode&perline=10" />
 </p>
+
+---
+
+## 🤖 Desenvolvimento com IA
+
+Uso IA como parceira de engenharia no dia a dia — todos os meus projetos foram construídos em par com o **Claude**.
+Eu defino a arquitetura, o problema e os critérios; a IA acelera pesquisa, implementação, revisão e documentação.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+</p>
+
+- 🧭 **Engenharia de prompt e contexto** — especificar problemas, restrições e critérios de aceite para gerar código confiável
+- 🛠️ **Desenvolvimento agêntico** — Claude Code com repositórios, skills e servidores MCP
+- 🔍 **Revisão crítica** — validar, testar e corrigir o que a IA produz antes de ir para produção
+- 🧩 **Apps com LLM** — sistemas multiagente (ex.: Pirâmide de Glasser, com Curador e Mentor sobre Gemini, Groq ou Ollama)
 
 ---
 
@@ -61,8 +82,7 @@ const ME: Kevin = Kevin {
 | 🧬 **[NOVA](https://github.com/vinKe005/NOVA)** | Chip virtual para rodar, treinar e comprimir uma IA escrita inteiramente em microcódigo | Rust · NASM |
 | 🕸️ **[CodeGraph](https://github.com/vinKe005/codegraph-me-)** | Fork com alterações próprias de uma ferramenta que mapeia código em grafo | TypeScript · Svelte |
 | ⏱️ **Clock-crash** | CLI que trava os clocks da GPU NVIDIA para evitar micro-stuttering, monitorando temperatura via NVML e CUDA Driver API | Rust |
-| 🃏 **[Sorteio de Desafios](https://vinke005.github.io/Cards/)** | Sorteador de cartas de desafios para grupos, com tema do Egito antigo | Web |
-| 📷 **[PhotoCraft Mobile](https://github.com/vinKe005/photocraft-web-mobile)** | Versão web mobile e APK Android nativo do PhotoCraft | Web · Android |
+| 📷 **[PhotoCraft Mobile](https://github.com/vinKe005/photocraft-web-mobile)** | Versão web mobile do PhotoCraft | Web |
 | ⚡ **Symbiosis** | Otimizador de Windows para notebook gamer | Rust |
 | 🔺 **Pirâmide de Glasser** | Trilha de estudo com dois agentes de IA (Curador e Mentor) baseada na pirâmide de aprendizagem | JavaScript · IA |
 
@@ -71,16 +91,17 @@ const ME: Kevin = Kevin {
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vinKe005&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinKe005&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9&langs_count=8" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vinKe005&theme=radical&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="32%" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="32%" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="32%" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vinKe005&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=vinKe005&theme=dark&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" />
 </p>
 
 ---
@@ -88,7 +109,7 @@ const ME: Kevin = Kevin {
 ## 🏆 Troféus
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vinKe005&theme=matrix&no-frame=true&no-bg=true&margin-w=6&row=1" />
+  <img src="https://github-profile-trophy.vercel.app/?username=vinKe005&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=-1&rank=-C,-B,-UNKNOWN" />
 </p>
 
 ---
