@@ -78,13 +78,13 @@ Eu defino a arquitetura, o problema e os critérios; a IA acelera pesquisa, impl
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| 🎯 **[Underfill / ADES](https://github.com/vinKe005/ADES-releases)** | Estação CAM para jetting de underfill: lê Gerber (RS-274X), o técnico marca fiduciais e pontos e exporta o job pronto para a máquina | Rust |
-| 🧬 **[NOVA](https://github.com/vinKe005/NOVA)** | Chip virtual para rodar, treinar e comprimir uma IA escrita inteiramente em microcódigo | Rust · NASM |
-| 🕸️ **[CodeGraph](https://github.com/vinKe005/codegraph-me-)** | Fork com alterações próprias de uma ferramenta que mapeia código em grafo | TypeScript · Svelte |
-| ⏱️ **Clock-crash** | CLI que trava os clocks da GPU NVIDIA para evitar micro-stuttering, monitorando temperatura via NVML e CUDA Driver API | Rust |
-| 📷 **[PhotoCraft Mobile](https://github.com/vinKe005/photocraft-web-mobile)** | Versão web mobile do PhotoCraft | Web |
-| ⚡ **Symbiosis** | Otimizador de Windows para notebook gamer | Rust |
-| 🔺 **Pirâmide de Glasser** | Trilha de estudo com dois agentes de IA (Curador e Mentor) baseada na pirâmide de aprendizagem | JavaScript · IA |
+| <img src="assets/icons/ades.png" width="28" align="center" /> **[Underfill / ADES](https://github.com/vinKe005/ADES-releases)** | Estação CAM para jetting de underfill: lê Gerber (RS-274X), o técnico marca fiduciais e pontos e exporta o job pronto para a máquina | Rust |
+| <img src="assets/icons/nova.svg" width="28" align="center" /> **[NOVA](https://github.com/vinKe005/NOVA)** | Chip virtual para rodar, treinar e comprimir uma IA escrita inteiramente em microcódigo | Rust · NASM |
+| <img src="assets/icons/codegraph.svg" width="28" align="center" /> **[CodeGraph](https://github.com/vinKe005/codegraph-me-)** | Fork com alterações próprias de uma ferramenta que mapeia código em grafo | TypeScript · Svelte |
+| <img src="assets/icons/clock-crash.svg" width="28" align="center" /> **Clock-crash** | CLI que trava os clocks da GPU NVIDIA para evitar micro-stuttering, monitorando temperatura via NVML e CUDA Driver API | Rust |
+| <img src="assets/icons/photocraft.png" width="28" align="center" /> **[PhotoCraft Mobile](https://github.com/vinKe005/photocraft-web-mobile)** | Versão web mobile do PhotoCraft | Web |
+| <img src="assets/icons/symbiosis.png" width="28" align="center" /> **Symbiosis** | Otimizador de Windows para notebook gamer | Rust |
+| <img src="assets/icons/glasser.svg" width="28" align="center" /> **Pirâmide de Glasser** | Trilha de estudo com dois agentes de IA (Curador e Mentor) baseada na pirâmide de aprendizagem | JavaScript · IA |
 
 ---
 
