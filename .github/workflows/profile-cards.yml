@@ -2,7 +2,10 @@ name: Atualizar cards do perfil
 
 on:
   schedule:
-    - cron: "17 */12 * * *"
+    - cron: "7 * * * *"
+  push:
+    branches: [main]
+    paths: ["scripts/**"]
   workflow_dispatch:
 
 permissions:
@@ -25,7 +28,8 @@ jobs:
         run: |
           git pull --rebase origin main || true
           python3 scripts/trophies.py
+          python3 scripts/radar.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/trophies.svg
+          git add assets/trophies.svg assets/skills-radar.svg
           git diff --cached --quiet || (git commit -m "Atualiza troféus" && git push)

@@ -91,6 +91,10 @@ Eu defino a arquitetura, o problema e os critérios; a IA acelera pesquisa, impl
 ## 📊 Estatísticas
 
 <p align="center">
+  <img src="./assets/skills-radar.svg" width="80%" />
+</p>
+
+<p align="center">
   <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" />
 </p>
 

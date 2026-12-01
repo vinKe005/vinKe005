@@ -1,0 +1,16 @@
+{
+  "_comentario": "Cada repo soma os seus commits nas skills marcadas. Repos públicos são contados ao vivo pela API; para os privados vale o número em 'commits' (atualize quando quiser).",
+  "skills": ["Rust", "Baixo nível", "Automação industrial", "IA / LLM", "Web", "Hardware"],
+  "repos": {
+    "Underfill":              {"skills": ["Rust", "Automação industrial"], "private": true, "commits": 96},
+    "NOVA":                   {"skills": ["Rust", "Baixo nível", "IA / LLM"]},
+    "codegraph-me-":          {"skills": ["Web", "IA / LLM"]},
+    "Clock-crash":            {"skills": ["Rust", "Baixo nível", "Hardware"], "private": true, "commits": 14},
+    "photocraft-web-mobile":  {"skills": ["Web"]},
+    "Symbiosis-":             {"skills": ["Rust", "Baixo nível"], "private": true, "commits": 5},
+    "Pir-mide-Glasser":       {"skills": ["Web", "IA / LLM"], "private": true, "commits": 5},
+    "Economist":              {"skills": ["Rust"]},
+    "medidor-tensao-arduino": {"skills": ["Hardware"]},
+    "Forge-":                 {"skills": ["Rust", "Baixo nível"], "private": true, "commits": 1}
+  }
+}
