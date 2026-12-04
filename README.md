@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Desenvolvedor+Rust+%F0%9F%A6%80;Engenharia+SMD+na+ind%C3%BAstria+%E2%9A%99%EF%B8%8F;Pesquisa+em+IA+e+hardware+%F0%9F%A7%A0" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Desenvolvedor+Rust;Engenharia+SMD+na+ind%C3%BAstria;Pesquisa+em+IA+e+hardware" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 ### [Underfill / ADES](https://github.com/vinKe005/ADES-releases) · Rust
 
@@ -39,7 +39,7 @@ O NOVA é um chip virtual para executar, treinar e comprimir redes neurais em mi
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
 ```rust
 struct Kevin {
@@ -51,7 +51,7 @@ struct Kevin {
 }
 
 const ME: Kevin = Kevin {
-    local:     "Manaus, AM — Brasil 🌳",
+    local:     "Manaus, AM — Brasil",
     atuacao:   "Estagiário de Engenharia SMD (manufatura eletrônica)",
     formacao:  "Graduação em Engenharia de Software",
     foco:      ["Rust", "Sistemas de baixo nível", "Computação gráfica", "IA"],
@@ -59,13 +59,13 @@ const ME: Kevin = Kevin {
 };
 ```
 
-- 🏭 Crio ferramentas reais para o chão de fábrica: conversores de receitas, estações CAM e verificação de fixtures
-- 🦀 Rust é minha linguagem principal — do desktop ao baixo nível
-- 🧠 Estudando como levar uma IA autoral até o nível de microcódigo
+- Crio ferramentas reais para o chão de fábrica: conversores de receitas, estações CAM e verificação de fixtures
+- Rust é minha linguagem principal — do desktop ao baixo nível
+- Estudando como levar uma IA autoral até o nível de microcódigo
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,js,ts,html,css,arduino,git,github,windows,vscode&perline=10" />
@@ -73,7 +73,7 @@ const ME: Kevin = Kevin {
 
 ---
 
-## 🤖 Desenvolvimento com IA
+## Desenvolvimento com IA
 
 Uso IA como parceira de engenharia no dia a dia — todos os meus projetos foram construídos em par com o **Claude**.
 Eu defino a arquitetura, o problema e os critérios; a IA acelera pesquisa, implementação, revisão e documentação.
@@ -87,14 +87,14 @@ Eu defino a arquitetura, o problema e os critérios; a IA acelera pesquisa, impl
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
 </p>
 
-- 🧭 **Engenharia de prompt e contexto** — especificar problemas, restrições e critérios de aceite para gerar código confiável
-- 🛠️ **Desenvolvimento agêntico** — Claude Code com repositórios, skills e servidores MCP
-- 🔍 **Revisão crítica** — validar, testar e corrigir o que a IA produz antes de ir para produção
-- 🧩 **Apps com LLM** — sistemas multiagente (ex.: Pirâmide de Glasser, com Curador e Mentor sobre Gemini, Groq ou Ollama)
+- **Engenharia de prompt e contexto** — especificar problemas, restrições e critérios de aceite para gerar código confiável
+- **Desenvolvimento agêntico** — Claude Code com repositórios, skills e servidores MCP
+- **Revisão crítica** — validar, testar e corrigir o que a IA produz antes de ir para produção
+- **Apps com LLM** — sistemas multiagente (ex.: Pirâmide de Glasser, com Curador e Mentor sobre Gemini, Groq ou Ollama)
 
 ---
 
-## 📊 Estatísticas
+## Estatísticas
 
 <p align="center">
   <img src="./assets/skills-radar.svg" width="80%" />
@@ -116,7 +116,7 @@ Eu defino a arquitetura, o problema e os critérios; a IA acelera pesquisa, impl
 
 ---
 
-## 🏆 Troféus
+## Troféus
 
 <p align="center">
   <img src="./assets/trophies.svg" width="100%" />
