@@ -1,21 +1,6 @@
-<!-- Banner animado -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00ff9c&height=200&section=header&text=Kevin%20Figueiredo&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Rust%20%E2%80%A2%20Sistemas%20%E2%80%A2%20Engenharia%20SMD%20%E2%80%A2%20IA&descAlignY=58&descSize=18" />
-</p>
+# Kevin Figueiredo
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Desenvolvedor+Rust;Engenharia+SMD+na+ind%C3%BAstria;Pesquisa+em+IA+e+hardware" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/kevin-mikael-ribeiro-de-figueiredo-6a90a3263"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:kevin.mikaelbht@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=vinKe005&style=for-the-badge&color=00ff9c&label=VISITAS" />
-</p>
-
----
+Sou estagiário de engenharia SMD em Manaus e desenvolvo ferramentas em Rust para o chão de fábrica. No projeto NOVA, exploro arquitetura de computadores e aprendizado de máquina.
 
 ## Projetos em destaque
 
@@ -26,6 +11,8 @@ No chão de fábrica, o técnico usa o ADES para preparar a aplicação de under
 ### [NOVA](https://github.com/vinKe005/NOVA) · Rust e microcódigo
 
 O NOVA é um chip virtual para executar, treinar e comprimir redes neurais em microcódigo. No [experimento com XOR](https://github.com/vinKe005/NOVA#exemplos), reduzir a precisão de F32 para INT4 levou os pesos de 96 para 20 bytes, com erro quadrático médio de aproximadamente 0,002. Com pesos ternários, o tamanho caiu para 14 bytes e o erro subiu para 0,069.
+
+[LinkedIn](https://linkedin.com/in/kevin-mikael-ribeiro-de-figueiredo-6a90a3263) · [E-mail](mailto:kevin.mikaelbht@gmail.com)
 
 ### Outros projetos
 
@@ -108,18 +95,6 @@ Eu defino a arquitetura, o problema e os critérios; a IA acelera pesquisa, impl
   <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="32%" />
   <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="32%" />
   <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="32%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=vinKe005&theme=dark&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" />
-</p>
-
----
-
-## Troféus
-
-<p align="center">
-  <img src="./assets/trophies.svg" width="100%" />
 </p>
 
 ---
