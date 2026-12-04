@@ -17,6 +17,28 @@
 
 ---
 
+## 🚀 Projetos em destaque
+
+### [Underfill / ADES](https://github.com/vinKe005/ADES-releases) · Rust
+
+No chão de fábrica, o técnico usa o ADES para preparar a aplicação de underfill em uma placa. Ele abre o arquivo Gerber (RS-274X), marca os fiduciais e os pontos de aplicação e exporta o job para a máquina de jetting.
+
+### [NOVA](https://github.com/vinKe005/NOVA) · Rust e microcódigo
+
+O NOVA é um chip virtual para executar, treinar e comprimir redes neurais em microcódigo. No [experimento com XOR](https://github.com/vinKe005/NOVA#exemplos), reduzir a precisão de F32 para INT4 levou os pesos de 96 para 20 bytes, com erro quadrático médio de aproximadamente 0,002. Com pesos ternários, o tamanho caiu para 14 bytes e o erro subiu para 0,069.
+
+### Outros projetos
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| <img src="assets/icons/codegraph.svg" width="28" align="center" /> **[CodeGraph](https://github.com/vinKe005/codegraph-me-)** | Fork com alterações próprias de uma ferramenta que mapeia código em grafo | TypeScript · Svelte |
+| <img src="assets/icons/clock-crash.svg" width="28" align="center" /> **Clock-crash** | CLI que trava os clocks da GPU NVIDIA para evitar micro-stuttering, monitorando temperatura via NVML e CUDA Driver API | Rust |
+| <img src="assets/icons/photocraft.png" width="28" align="center" /> **[PhotoCraft Mobile](https://github.com/vinKe005/photocraft-web-mobile)** | Versão web mobile do PhotoCraft | Web |
+| <img src="assets/icons/symbiosis.png" width="28" align="center" /> **Symbiosis** | Otimizador de Windows para notebook gamer | Rust |
+| <img src="assets/icons/glasser.svg" width="28" align="center" /> **Pirâmide de Glasser** | Trilha de estudo com dois agentes de IA (Curador e Mentor) baseada na pirâmide de aprendizagem | JavaScript · IA |
+
+---
+
 ## 👨‍💻 Sobre mim
 
 ```rust
@@ -69,22 +91,6 @@ Eu defino a arquitetura, o problema e os critérios; a IA acelera pesquisa, impl
 - 🛠️ **Desenvolvimento agêntico** — Claude Code com repositórios, skills e servidores MCP
 - 🔍 **Revisão crítica** — validar, testar e corrigir o que a IA produz antes de ir para produção
 - 🧩 **Apps com LLM** — sistemas multiagente (ex.: Pirâmide de Glasser, com Curador e Mentor sobre Gemini, Groq ou Ollama)
-
----
-
-## 🚀 Projetos em destaque
-
-<sub>Ordenados pelos repositórios em que eu mais commito.</sub>
-
-| Projeto | Descrição | Stack |
-|---|---|---|
-| <img src="assets/icons/ades.png" width="28" align="center" /> **[Underfill / ADES](https://github.com/vinKe005/ADES-releases)** | Estação CAM para jetting de underfill: lê Gerber (RS-274X), o técnico marca fiduciais e pontos e exporta o job pronto para a máquina | Rust |
-| <img src="assets/icons/nova.svg" width="28" align="center" /> **[NOVA](https://github.com/vinKe005/NOVA)** | Chip virtual para rodar, treinar e comprimir uma IA escrita inteiramente em microcódigo | Rust · NASM |
-| <img src="assets/icons/codegraph.svg" width="28" align="center" /> **[CodeGraph](https://github.com/vinKe005/codegraph-me-)** | Fork com alterações próprias de uma ferramenta que mapeia código em grafo | TypeScript · Svelte |
-| <img src="assets/icons/clock-crash.svg" width="28" align="center" /> **Clock-crash** | CLI que trava os clocks da GPU NVIDIA para evitar micro-stuttering, monitorando temperatura via NVML e CUDA Driver API | Rust |
-| <img src="assets/icons/photocraft.png" width="28" align="center" /> **[PhotoCraft Mobile](https://github.com/vinKe005/photocraft-web-mobile)** | Versão web mobile do PhotoCraft | Web |
-| <img src="assets/icons/symbiosis.png" width="28" align="center" /> **Symbiosis** | Otimizador de Windows para notebook gamer | Rust |
-| <img src="assets/icons/glasser.svg" width="28" align="center" /> **Pirâmide de Glasser** | Trilha de estudo com dois agentes de IA (Curador e Mentor) baseada na pirâmide de aprendizagem | JavaScript · IA |
 
 ---
 
