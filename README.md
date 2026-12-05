@@ -12,7 +12,10 @@ No chão de fábrica, o técnico usa o ADES para preparar a aplicação de under
 
 O NOVA é um chip virtual para executar, treinar e comprimir redes neurais em microcódigo. No [experimento com XOR](https://github.com/vinKe005/NOVA#exemplos), reduzir a precisão de F32 para INT4 levou os pesos de 96 para 20 bytes, com erro quadrático médio de aproximadamente 0,002. Com pesos ternários, o tamanho caiu para 14 bytes e o erro subiu para 0,069.
 
-[LinkedIn](https://linkedin.com/in/kevin-mikael-ribeiro-de-figueiredo-6a90a3263) · [E-mail](mailto:kevin.mikaelbht@gmail.com)
+<p align="center">
+  <a href="https://linkedin.com/in/kevin-mikael-ribeiro-de-figueiredo-6a90a3263"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:kevin.mikaelbht@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 ### Outros projetos
 
