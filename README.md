@@ -14,6 +14,7 @@ O NOVA é um chip virtual para executar, treinar e comprimir redes neurais em mi
 
 <p align="center">
   <a href="https://linkedin.com/in/kevin-mikael-ribeiro-de-figueiredo-6a90a3263"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://vinke005.github.io/placa-coordenadas/"><img alt="Demo de coordenadas" src="https://img.shields.io/badge/Demo_de_coordenadas-16372e?style=for-the-badge" /></a>
   <a href="mailto:kevin.mikaelbht@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
