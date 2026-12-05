@@ -2,6 +2,12 @@
 
 Sou estagiário de engenharia SMD em Manaus e desenvolvo ferramentas em Rust para o chão de fábrica. No projeto NOVA, exploro arquitetura de computadores e aprendizado de máquina.
 
+<p>
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-24292F?style=for-the-badge&amp;logo=rust&amp;logoColor=white" />
+  <img alt="Dart" src="https://img.shields.io/badge/Dart-075985?style=for-the-badge&amp;logo=dart&amp;logoColor=white" />
+  <img alt="Delphi" src="https://img.shields.io/badge/Delphi-A61D35?style=for-the-badge&amp;logo=delphi&amp;logoColor=white" />
+</p>
+
 ## Projetos em destaque
 
 ### [Underfill / ADES](https://github.com/vinKe005/ADES-releases) · Rust
@@ -14,7 +20,6 @@ O NOVA é um chip virtual para executar, treinar e comprimir redes neurais em mi
 
 <p align="center">
   <a href="https://linkedin.com/in/kevin-mikael-ribeiro-de-figueiredo-6a90a3263"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://vinke005.github.io/placa-coordenadas/"><img alt="Demo de coordenadas" src="https://img.shields.io/badge/Demo_de_coordenadas-16372e?style=for-the-badge" /></a>
   <a href="mailto:kevin.mikaelbht@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -56,10 +61,10 @@ const ME: Kevin = Kevin {
 
 ---
 
-## Stack
+## Outras ferramentas e tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,js,ts,html,css,arduino,git,github,windows,vscode&perline=10" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,arduino,git,github,windows,vscode&perline=10" />
 </p>
 
 ---
