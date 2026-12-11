@@ -1,6 +1,6 @@
 # Kevin Figueiredo
 
-Sou estagiário de engenharia SMD em Manaus e desenvolvo ferramentas em Rust para o chão de fábrica. No projeto NOVA, exploro arquitetura de computadores e aprendizado de máquina.
+Sou estagiário de engenharia SMD em Manaus e desenvolvo ferramentas em Rust para o chão de fábrica. No NOVA, exploro arquitetura de computadores e aprendizado de máquina. Também desenvolvo aplicações web e já trabalhei com medição de tensão em placas usando Arduino.
 
 <p>
   <img alt="Rust" src="https://img.shields.io/badge/Rust-24292F?style=for-the-badge&amp;logo=rust&amp;logoColor=white" />
@@ -23,10 +23,13 @@ O NOVA é um chip virtual para executar, treinar e comprimir redes neurais em mi
   <a href="mailto:kevin.mikaelbht@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-### Outros projetos
+### Aplicações, ferramentas e eletrônica
 
 | Projeto | Descrição | Stack |
 |---|---|---|
+| **[Medidor de tensão](https://github.com/vinKe005/medidor-tensao-arduino)** | Projeto de conclusão do curso técnico. Monitora a tensão de placas em teste, exibe a leitura em LCD e emite alerta sonoro acima de 1 V. | Arduino UNO |
+| **[Economist](https://github.com/vinKe005/Economist)** | App instalável no iPhone para finanças pessoais, com análise de orçamento e projeção de patrimônio. Os dados ficam no aparelho. | Web · PWA |
+| **[Cards](https://github.com/vinKe005/Cards)** | Sorteador de cartas de desafios para grupos, com tema do Egito antigo. | Web |
 | <img src="assets/icons/codegraph.svg" width="28" align="center" /> **[CodeGraph](https://github.com/vinKe005/codegraph-me-)** | Fork com alterações próprias de uma ferramenta que mapeia código em grafo | TypeScript · Svelte |
 | <img src="assets/icons/clock-crash.svg" width="28" align="center" /> **Clock-crash** | CLI que trava os clocks da GPU NVIDIA para evitar micro-stuttering, monitorando temperatura via NVML e CUDA Driver API | Rust |
 | <img src="assets/icons/photocraft.png" width="28" align="center" /> **[PhotoCraft Mobile](https://github.com/vinKe005/photocraft-web-mobile)** | Versão web mobile do PhotoCraft | Web |
